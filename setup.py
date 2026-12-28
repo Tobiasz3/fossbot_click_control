@@ -4,7 +4,7 @@ package_name = 'fossbot_click_control'
 
 setup(
     name=package_name,
-    version='0.0.0',
+    version='0.1.0',
     packages=find_packages(exclude=['test']),
     data_files=[
         ('share/ament_index/resource_index/packages',
@@ -13,10 +13,10 @@ setup(
     ],
     install_requires=['setuptools'],
     zip_safe=True,
-    maintainer='fossbot',
-    maintainer_email='fossbot@todo.todo',
-    description='TODO: Package description',
-    license='TODO: License declaration',
+    maintainer='Tobiasz Trzeciak',
+    maintainer_email='tobiasz.trzeciak@student.put.poznan.pl',
+    description='Sterowanie FOSSBotem poprzez klikanie w obraz kamery',
+    license='MIT',
     extras_require={
         'test': [
             'pytest',

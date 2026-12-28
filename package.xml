@@ -2,15 +2,17 @@
 <?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
 <package format="3">
   <name>fossbot_click_control</name>
-  <version>0.0.0</version>
-  <description>TODO: Package description</description>
-  <maintainer email="fossbot@todo.todo">fossbot</maintainer>
-  <license>TODO: License declaration</license>
+  <version>0.1.0</version>
+  <description>Sterowanie FOSSBotem poprzez klikanie w obraz kamery</description>
+  <maintainer email="tobiasz.trzeciak@student.put.poznan.pl">Tobiasz Trzeciak</maintainer>
+  <license>MIT</license>
 
   <depend>rclpy</depend>
   <depend>sensor_msgs</depend>
   <depend>geometry_msgs</depend>
   <depend>cv_bridge</depend>
+  <exec_depend>python3-opencv</exec_depend>
+  <exec_depend>python3-numpy</exec_depend>
 
   <test_depend>ament_copyright</test_depend>
   <test_depend>ament_flake8</test_depend>
